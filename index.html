@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shirt Nepal | Wholesale Shirt Supplier Across Nepal</title>
+
+    <meta name="description"
+        content="Shirt Nepal is a trusted wholesale shirt supplier serving retailers and clothing stores across Nepal. Formal shirts, casual shirts, school shirts, fashion shirts and bulk orders available.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial, Helvetica, sans-serif;
+            scroll-behavior: smooth;
+        }
+
+        body {
+            color: #222;
+            line-height: 1.6;
+        }
+
+        header {
+            background: #0f172a;
+            padding: 15px 8%;
+            position: sticky;
+            top: 0;
+            z-index: 1000;
+        }
+
+        nav {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .logo {
+            color: white;
+            font-size: 1.6rem;
+            font-weight: bold;
+        }
+
+        nav ul {
+            display: flex;
+            gap: 25px;
+            list-style: none;
+        }
+
+        nav a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+        }
+
+        .hero {
+            background: linear-gradient(135deg, #0f172a, #1d4ed8);
+            color: white;
+            padding: 120px 8%;
+            text-align: center;
+        }
+
+        .hero h1 {
+            font-size: 3rem;
+            margin-bottom: 15px;
+        }
+
+        .hero p {
+            max-width: 800px;
+            margin: auto;
+            font-size: 1.1rem;
+            margin-bottom: 30px;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 14px 28px;
+            background: white;
+            color: #1d4ed8;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: bold;
+        }
+
+        section {
+            padding: 80px 8%;
+        }
+
+        .section-title {
+            text-align: center;
+            margin-bottom: 40px;
+            font-size: 2rem;
+        }
+
+        .products {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 25px;
+        }
+
+        .card {
+            background: white;
+            border-radius: 12px;
+            padding: 25px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-5px);
+        }
+
+        .card h3 {
+            margin-bottom: 10px;
+            color: #1d4ed8;
+        }
+
+        .about {
+            background: #f8fafc;
+        }
+
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .feature {
+            background: white;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+        }
+
+        .contact {
+            background: #0f172a;
+            color: white;
+            text-align: center;
+        }
+
+        .contact p {
+            margin: 10px 0;
+        }
+
+        .contact .btn {
+            margin-top: 20px;
+        }
+
+        footer {
+            background: #020617;
+            color: #cbd5e1;
+            text-align: center;
+            padding: 20px;
+        }
+
+        .whatsapp {
+            position: fixed;
+            right: 20px;
+            bottom: 20px;
+            background: #25D366;
+            color: white;
+            padding: 15px 20px;
+            border-radius: 50px;
+            text-decoration: none;
+            font-weight: bold;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+        }
+
+        .stats {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 20px;
+            margin-top: 40px;
+        }
+
+        .stat {
+            background: white;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+            text-align: center;
+        }
+
+        .stat h3 {
+            font-size: 2rem;
+            color: #1d4ed8;
+        }
+
+        @media(max-width:768px) {
+
+            nav {
+                flex-direction: column;
+                gap: 15px;
+            }
+
+            nav ul {
+                flex-wrap: wrap;
+                justify-content: center;
+            }
+
+            .hero h1 {
+                font-size: 2rem;
+            }
+
+            .hero {
+                padding: 80px 20px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <nav>
+            <div class="logo">Shirt Nepal</div>
+
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section class="hero" id="home">
+
+        <h1>Nepal's Trusted Wholesale Shirt Supplier</h1>
+
+        <p>
+            Premium shirts for retailers, distributors and clothing stores across Nepal.
+            We supply formal shirts, casual shirts, fashion shirts, school shirts and bulk orders at competitive
+            wholesale prices.
+        </p>
+
+        <a href="#contact" class="btn">Request Wholesale Pricing</a>
+
+    </section>
+
+    <section id="products">
+
+        <h2 class="section-title">Our Product Categories</h2>
+
+        <div class="products">
+
+            <div class="card">
+                <h3>Formal Shirts</h3>
+                <p>Professional office and business shirts for retailers and corporate customers.</p>
+            </div>
+
+            <div class="card">
+                <h3>Casual Shirts</h3>
+                <p>Comfortable and stylish everyday shirts in multiple colors and designs.</p>
+            </div>
+
+            <div class="card">
+                <h3>Fashion Shirts</h3>
+                <p>Trending designs and seasonal collections for modern clothing stores.</p>
+            </div>
+
+            <div class="card">
+                <h3>School Shirts</h3>
+                <p>Bulk school uniform shirts for institutions, suppliers and distributors.</p>
+            </div>
+
+            <div class="card">
+                <h3>Plain Shirts</h3>
+                <p>Ideal for branding, printing, uniforms and custom orders.</p>
+            </div>
+
+            <div class="card">
+                <h3>Bulk Orders</h3>
+                <p>Special pricing and nationwide delivery for large wholesale purchases.</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section>
+
+        <h2 class="section-title">Why Choose Shirt Nepal?</h2>
+
+        <div class="features">
+
+            <div class="feature">✓ Competitive Wholesale Pricing</div>
+            <div class="feature">✓ Nationwide Delivery</div>
+            <div class="feature">✓ Reliable Stock Availability</div>
+            <div class="feature">✓ Fast Order Processing</div>
+            <div class="feature">✓ Quality Checked Products</div>
+            <div class="feature">✓ Long-Term Business Partnerships</div>
+
+        </div>
+
+        <div class="stats">
+
+            <div class="stat">
+                <h3>100+</h3>
+                <p>Retail Partners</p>
+            </div>
+
+            <div class="stat">
+                <h3>7</h3>
+                <p>Days Support</p>
+            </div>
+
+            <div class="stat">
+                <h3>75+</h3>
+                <p>Shirt Designs</p>
+            </div>
+
+            <div class="stat">
+                <h3>All Nepal</h3>
+                <p>Delivery Coverage</p>
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="about" id="about">
+
+        <h2 class="section-title">About Shirt Nepal</h2>
+
+        <p style="max-width:900px;margin:auto;text-align:center;font-size:1.05rem;">
+            Shirt Nepal is a dedicated wholesale shirt supplier serving retailers,
+            distributors and clothing businesses across Nepal.
+            Our mission is to provide quality shirts at competitive wholesale prices
+            while maintaining dependable inventory, reliable delivery and excellent customer support.
+
+            We work with businesses of all sizes and help them grow through
+            consistent supply, attractive pricing and long-term partnerships.
+        </p>
+
+    </section>
+
+    <section class="contact" id="contact">
+
+        <h2 class="section-title">Wholesale Inquiries Welcome</h2>
+
+        <p><strong>Phone:</strong> +977-98XXXXXXXX</p>
+
+        <p><strong>Email:</strong> sales@shirtnepal.com</p>
+
+        <p><strong>Location:</strong> Kathmandu, Nepal</p>
+
+        <p><strong>Coverage:</strong> Delivery Available Across Nepal</p>
+
+        <a href="mailto:sales@shirtnepal.com" class="btn">
+            Email Us
+        </a>
+
+    </section>
+
+    <footer>
+        © 2026 Shirt Nepal. All Rights Reserved.
+    </footer>
+
+    <a class="whatsapp" href="https://wa.me/97798XXXXXXXX" target="_blank">
+        WhatsApp
+    </a>
+
+</body>
+
+</html>
